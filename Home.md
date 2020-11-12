@@ -1,5 +1,5 @@
 # The Tailor of Fabric for Fabric
-FabricTailor is a **skin** *changing / restoring* mod. It works in singleplayer environment or on server without clients needing to install it (serverside). It also saves skin directly to playerdata, meaning that it will show skin even if you don't have internet connection next time. It can also fetch *capes*, if you set your skin by someone's name who has it.
+FabricTailor is a **skin** *changing / restoring* mod. It works in singleplayer environment or on server without clients needing to install it (in other words, serverside). It also saves skin directly to playerdata, meaning that it will show skin even if you don't have internet connection next time. It can also fetch *capes*, if you set your skin by someone's name who has it.
 *As a bonus it also fetches skins from ely.by service*.
 
 ## How to use
