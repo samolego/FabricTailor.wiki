@@ -19,8 +19,6 @@ FabricTailor is a **skin** *changing / restoring* mod. It works in singleplayer 
 ## Features
 * Supports both skin models (classic - Steve or slim - Alex)
 * Skin saving - each skin is saved to playerdata
-* Works in offline or online mode
-    * Note - for first setting of skin, FabricTailor needs a valid internet connection.
 * Toggle capes for the whole server
 * Limit skin changing with timer
 
