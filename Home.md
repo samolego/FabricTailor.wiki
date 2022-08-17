@@ -15,12 +15,20 @@ FabricTailor is a **skin** *changing / restoring* mod. It works in singleplayer 
     * `upload` - sets the image from disk
         * `classic <file_path>` - classic (Steve) format of the skin
         * `slim <file_path>` - slim (Alex) format of the skin
+    * `custom` - sets the image from custom path (url / disk)
+        * `classic <skin filename>` - classic (Steve) format of the skin
+        * `slim <skin filename>` - slim (Alex) format of the skin
 
-## Features
+## Features (for all, even vanilla players)
 * Supports both skin models (classic - Steve or slim - Alex)
 * Skin saving - each skin is saved to playerdata
 * Toggle capes for the whole server
 * Limit skin changing with timer
+
+## Clientside features (only for those who have the mod installed)
+* skin gui (keybind `k`)
+* HD skin support
+* custom capes support
 
 ## Examples
 ```
