@@ -23,7 +23,7 @@ FabricTailor is a **skin** *changing / restoring* mod. It works in singleplayer 
 
 FabricTailor provides permission support for permission manager of your choice. Skin changing is granted by default.
 
-/skin command permission
+`/skin` command permission
 ```
 fabrictailor.command.skin
 ```
@@ -33,6 +33,10 @@ fabrictailor.command.skin.set
 fabrictailor.command.skin.clear
 ```
 
+It's simikar for `/fabrictailor` command
+```
+fabrictailor.command.fabrictailor[.<any subcommand in command tree>]
+```
 
 ## Features (for all, even vanilla players)
 * Supports both skin models (classic - Steve or slim - Alex)
