@@ -33,7 +33,7 @@ fabrictailor.command.skin.set
 fabrictailor.command.skin.clear
 ```
 
-It's simikar for `/fabrictailor` command
+It's similar for `/fabrictailor` command
 ```
 fabrictailor.command.fabrictailor[.<any subcommand in command tree>]
 ```
