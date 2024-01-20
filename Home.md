@@ -19,6 +19,21 @@ FabricTailor is a **skin** *changing / restoring* mod. It works in singleplayer 
         * `classic <skin filename>` - classic (Steve) format of the skin
         * `slim <skin filename>` - slim (Alex) format of the skin
 
+## Permissions
+
+FabricTailor provides permission support for permission manager of your choice. Skin changing is granted by default.
+
+/skin command permission
+```
+fabrictailor.command.skin
+```
+You can also disable skin clearing / setting only
+```
+fabrictailor.command.skin.set
+fabrictailor.command.skin.clear
+```
+
+
 ## Features (for all, even vanilla players)
 * Supports both skin models (classic - Steve or slim - Alex)
 * Skin saving - each skin is saved to playerdata
